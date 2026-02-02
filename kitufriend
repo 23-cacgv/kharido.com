@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fresh Grocery Store</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+    }
+    header {
+      background: #2e7d32;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: #1b5e20;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      padding: 20px;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+    .card button {
+      background: #2e7d32;
+      color: white;
+      border: none;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    footer {
+      background: #1b5e20;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Fresh Grocery Store</h1>
+    <p>Sabhi tarah ki grocery ek jagah</p>
+  </header>  <nav>
+    <a href="#">Home</a>
+    <a href="#">Vegetables</a>
+    <a href="#">Fruits</a>
+    <a href="#">Dairy</a>
+    <a href="#">Contact</a>
+  </nav>  <div class="container">
+    <h2>Popular Products</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://via.placeholder.com/200x150" alt="Aloo" />
+        <h3>Aloo</h3>
+        <p>₹30 / kg</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/200x150" alt="Tamatar" />
+        <h3>Tamatar</h3>
+        <p>₹40 / kg</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/200x150" alt="Doodh" />
+        <h3>Doodh</h3>
+        <p>₹55 / litre</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/200x150" alt="Chawal" />
+        <h3>Chawal</h3>
+        <p>₹60 / kg</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </div>  <footer>
+    <p>© 2026 Fresh Grocery Store | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
